@@ -1,0 +1,9 @@
+venv/
+__pycache__/
+*.pyc
+.env
+backend/storage/uploads/*
+!backend/storage/uploads/.gitkeep
+backend/storage/doc_aii.db
+frontend/dist/
+frontend/node_modules/
